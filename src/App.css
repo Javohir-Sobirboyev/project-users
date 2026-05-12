@@ -1,0 +1,31 @@
+body{
+  background-color: aqua;
+  height: 710px;
+}
+
+.App{
+  text-align: center;
+}
+
+.btns{
+  display: flex;
+  gap: 50px;
+  margin-left: 690px;
+  margin-bottom: 80px;
+}
+
+.card{
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  justify-content: space-around;
+  background-color: bisque;
+  border-radius: 20px;
+  color: black;
+}
+
+.btn{
+  height: 50px;
+  margin-top: 20px;
+  background-color: red;
+}
